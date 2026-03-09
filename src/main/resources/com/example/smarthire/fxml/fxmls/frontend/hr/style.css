@@ -1,0 +1,96 @@
+.root {
+    -fx-font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+/* TabPane Styling */
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: white;
+    -fx-border-color: #e3e6f0;
+    -fx-border-width: 0 0 1 0;
+}
+
+.tab {
+    -fx-background-color: transparent;
+    -fx-padding: 15 25;
+}
+
+.tab:selected {
+    -fx-border-color: #4e73df;
+    -fx-border-width: 0 0 4 0;
+}
+
+.tab .tab-label {
+    -fx-text-fill: #b7b9cc;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.tab:selected .tab-label {
+    -fx-text-fill: #4e73df;
+}
+
+/* Card Style */
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.05), 15, 0, 0, 10);
+}
+
+/* Inputs */
+.text-field, .text-area, .combo-box, .date-picker {
+    -fx-background-color: white;
+    -fx-border-color: #d1d3e2;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 10;
+}
+
+.text-field:focused, .combo-box:focused, .date-picker:focused {
+    -fx-border-color: #4e73df;
+    -fx-border-width: 2;
+}
+
+/* Buttons */
+.button-primary {
+    -fx-background-color: #4e73df;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.button-success {
+    -fx-background-color: #1cc88a;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+}
+
+.button-primary-small {
+    -fx-background-color: #4e73df;
+    -fx-text-fill: white;
+    -fx-font-size: 11px;
+    -fx-background-radius: 5;
+}
+
+.button-danger-small {
+    -fx-background-color: #e74a3b;
+    -fx-text-fill: white;
+    -fx-font-size: 11px;
+    -fx-background-radius: 5;
+}
+
+.error-label {
+    -fx-text-fill: #e74a3b;
+    -fx-font-size: 11px;
+}
+
+/* Table */
+.table-view {
+    -fx-background-color: transparent;
+}
+.table-view .column-header {
+    -fx-background-color: #f8f9fc;
+    -fx-text-fill: #4e73df;
+    -fx-font-weight: bold;
+}
